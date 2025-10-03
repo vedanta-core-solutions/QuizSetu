@@ -15,7 +15,7 @@ export default function NavbarClient() {
         const uniqueGroups = [...new Set(data.map(item => item.group))];
         setGroups(uniqueGroups);
       })
-      .catch(err => console.error("Failed to fetch groups:", err))
+      .catch(console.error)
       .finally(() => setLoading(false));
   }, []);
 
@@ -36,7 +36,7 @@ export default function NavbarClient() {
         return (
           <Link
             key={group}
-            href={`/quiz/${slug}`}
+            href={`/quiz/${slug}`} // points to [group]/page.jsx
             className={`px-4 py-2 font-semibold rounded-lg shadow-md transition ${
               isActive
                 ? "bg-white text-blue-600"

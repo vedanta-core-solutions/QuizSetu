@@ -7,7 +7,7 @@ export default function TopicClient({ group, subgroup }) {
   const [loading, setLoading] = useState(true);
 
   const cleanGroup = group.replace(/-/g, " ");
-  const cleanSubgroup = subgroup.replace(/-/g, " "); // safe here
+  const cleanSubgroup = subgroup.replace(/-/g, " ");
 
   useEffect(() => {
     fetch("/api/quiz")
@@ -29,12 +29,12 @@ export default function TopicClient({ group, subgroup }) {
   if (!topics.length) return <p className="text-center mt-10">No topics found.</p>;
 
   return (
-    <div className="p-6 grid grid-cols-2 md:grid-cols-3 gap-4">
+    <div className="p-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
       {topics.map(topic => (
         <Link
           key={topic}
           href={`/quiz/${group}/${subgroup}/${topic.toLowerCase().replace(/\s+/g, "-")}`}
-          className="border rounded-lg p-6 shadow hover:shadow-lg transition text-center"
+          className="border rounded-lg p-6 shadow hover:shadow-lg transition text-center bg-white"
         >
           {topic}
         </Link>

@@ -1,5 +1,5 @@
 import SubgroupClient from "./SubgroupClient";
 
-export default function SubgroupPage({ params }) {
+export default function GroupPage({ params }) {
   return <SubgroupClient group={params.group} />;
 }

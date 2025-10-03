@@ -3,8 +3,8 @@ import Providers from "./provider";
 import "./globals.css";
 import Footer from "./Components/Footer";
 import Header from "./Components/Header";
-// import Main from "./Components/Main";
-import Navbar from "./Components/Navbar";
+import NavbarClient from "./quiz/[group]/[subgroup]/[...topics]/Components/Components/NavbarClient";
+import Chatbot from "./Components/Chatbot/Chatbot";
 
 export const metadata = {
   title: "QuizSetu",
@@ -27,10 +27,11 @@ export default function RootLayout({ children }) {
       >
         <Providers>
         <Header />
-        <Navbar />
+        <NavbarClient />
         <main>
         {children}
        </main>
+       <Chatbot />
         <br/>
         <Footer />
         </Providers>
