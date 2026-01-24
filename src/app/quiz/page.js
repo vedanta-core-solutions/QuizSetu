@@ -1,5 +1,5 @@
 "use client";
-import GoogleQuizPage from "@/components/GoogleQuizPage";
+import GoogleQuizPage from "./google/page";
 
 export default function GoogleQuiz() {
   return (

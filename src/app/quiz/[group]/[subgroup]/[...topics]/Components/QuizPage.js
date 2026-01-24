@@ -62,7 +62,7 @@ export default function QuizPage({ params }) {
     return <p className="text-center mt-10">Loading quiz...</p>;
   }
 
-  if (questions.length === 5 {
+  if (questions.length === 0) {
     return <p className="text-center mt-10">No questions found for this topic.</p>;
   }
 

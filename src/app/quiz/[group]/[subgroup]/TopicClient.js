@@ -21,6 +21,7 @@ export default function TopicClient({ group, subgroup }) {
         const uniqueTopics = [...new Set(filtered.map(item => item.topic))];
         setTopics(uniqueTopics);
         setLoading(false);
+        let a=10
       })
       .catch(console.error);
   }, [cleanGroup, cleanSubgroup]);

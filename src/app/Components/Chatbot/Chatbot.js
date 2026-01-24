@@ -16,7 +16,7 @@ export default function FloatingChatbot() {
     if (!input.trim()) return;
 
     const userMsg = { sender: "user", message: input };
-    setMessages(prev => [...prev, userMsg]);
+    setMessages(prev => [...prev, userMsg]);         
     setInput("");
     setLoading(true);
 
